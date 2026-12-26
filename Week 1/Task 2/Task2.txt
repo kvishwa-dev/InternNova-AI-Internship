@@ -1,0 +1,4 @@
+Task 2: Setting Up AI Development Environment (20 Marks)
+
+- Python and VS Code is already installed in my system.
+- All necessary libraries (Numpy, pandas, matplotlib, seaborn, scikit-learn) have been installed.
